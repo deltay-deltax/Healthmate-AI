@@ -4,7 +4,7 @@ import 'package:http/http.dart' as http;
 Future<void> main() async {
   const question = "What kis your name ?";
   const apiKey =
-      "AIzaSyD64bBYWqhcPsrQpMjzXEtt8tsEVSpukX4"; // from Google AI Studio
+      "your api key"; // from Google AI Studio
   final url = Uri.parse(
     "https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent?key=$apiKey",
   );
