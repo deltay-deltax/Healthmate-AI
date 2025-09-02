@@ -1,0 +1,40 @@
+# Flutter/Dart/Pub related
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+
+# Build
+/build/
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+macos/Flutter/GeneratedPluginRegistrant.swift
+
+# Android
+/android/.gradle/
+android/app/build/
+android/local.properties
+android/key.properties
+
+# VSCode / IntelliJ / Xcode
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+xcuserdata/
+DerivedData/
+
+# OS Files
+*.DS_Store
+*.lock
+*.log
+
+# Environment/Secrets
+lib/secret_key/
+
+# Testing / Generated
+coverage/
+test/*.log
